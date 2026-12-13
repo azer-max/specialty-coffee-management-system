@@ -1,0 +1,4 @@
+.checkout-total { font-size: 1.4rem; font-weight: 700; }
+.pay-methods { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0; }
+.pay-methods button { min-height: 52px; border-radius: 12px; border: 1px solid var(--line); background: white; font-weight: 650; }
+.pay-methods button.is-active { background: var(--coffee); color: white; }

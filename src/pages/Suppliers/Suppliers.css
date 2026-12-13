@@ -1,0 +1,2 @@
+.suppliers-page, .stack { display: grid; gap: 12px; }
+.row-actions { display: flex; gap: 6px; flex-wrap: wrap; }

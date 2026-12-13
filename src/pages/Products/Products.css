@@ -1,0 +1,17 @@
+.products-page { display: grid; gap: 12px; }
+.linkish { background: none; border: 0; color: var(--coffee); font-weight: 700; padding: 0; }
+.product-row { display: inline-flex; align-items: center; gap: 10px; }
+.product-thumb {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex: 0 0 auto;
+}
+.product-thumb--empty {
+  display: grid;
+  place-items: center;
+  background: #f1e4db;
+  color: #6a4638;
+  font-size: 0.85rem;
+}

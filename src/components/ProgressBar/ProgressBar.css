@@ -1,0 +1,3 @@
+.progress-track { height: 8px; background: #efeae3; border-radius: 999px; overflow: hidden; }
+.progress-track span { display: block; height: 100%; background: var(--coffee); }
+.progress small { color: var(--muted); }

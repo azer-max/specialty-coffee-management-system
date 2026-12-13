@@ -1,0 +1,4 @@
+.inventory-page, .stack { display: grid; gap: 12px; }
+.inventory-page h2 { margin: 8px 0; font-size: 1.05rem; }
+.kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 900px) { .kpi-grid { grid-template-columns: 1fr 1fr; } }

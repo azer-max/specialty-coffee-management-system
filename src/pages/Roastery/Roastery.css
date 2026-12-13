@@ -1,0 +1,3 @@
+.roastery-page, .bag-label { display: grid; gap: 12px; }
+.bag-label { justify-items: center; text-align: center; }
+.roastery-page h2 { margin: 0; }

@@ -1,0 +1,78 @@
+export const messages = {
+  en: {
+    nav: {
+      overview: 'Overview', pos: 'Point of Sale', orders: 'Orders', products: 'Products & Menu', inventory: 'Inventory',
+      recipes: 'Recipes & Ingredients', employees: 'Employees & Shifts', branches: 'Branches', suppliers: 'Suppliers & Purchasing',
+      roastery: 'Roastery & Batches', equipment: 'Equipment & Maintenance', reports: 'Sales & Reports', finance: 'Expenses & Finance',
+      targets: 'Targets & Incentives', settings: 'Settings',
+    },
+    common: {
+      save: 'Save', cancel: 'Cancel', close: 'Close', create: 'Create', edit: 'Edit', search: 'Search', loading: 'Loading',
+      empty: 'Nothing here yet', retry: 'Try again', confirm: 'Confirm', delete: 'Remove', all: 'All branches',
+      today: 'Today', yesterday: 'Yesterday', week: 'This week', month: 'This month', custom: 'Custom range',
+      from: 'From', to: 'To', branch: 'Branch', status: 'Status', actions: 'Actions', demo: 'Demonstration data',
+      demoDetail: 'These figures come from the local sample database. They are not a live shop feed.',
+      forbidden: 'You do not have access to this page.', signIn: 'Sign in', signOut: 'Sign out', language: 'Language',
+      english: 'English', arabic: 'Arabic', required: 'This field is required.', saved: 'Saved.', failed: 'Could not complete that.',
+      back: 'Back', print: 'Print', export: 'Download CSV', next: 'Next', previous: 'Previous',
+    },
+    login: {
+      title: 'Welcome back', subtitle: 'Sign in to run the shop.', email: 'Email', password: 'Password',
+      submit: 'Sign in', demoHint: 'Sample accounts use the password Demo1234!. See the setup guide for each role.',
+    },
+    dashboard: {
+      title: 'Overview', subtitle: 'How the shops are doing right now.',
+      sales: "Today's sales", orders: 'Orders', aov: 'Average order', profit: 'Gross profit', target: 'Monthly target',
+      low: 'Low stock', staff: 'On duty', waste: 'Waste cost', vs: 'vs previous period', live: 'Live count',
+      trend: 'Sales over time', categories: 'Sales by category', hourly: 'Sales by hour', payments: 'Payments',
+      sellers: 'Best sellers', branches: 'Sales by branch', alerts: 'Stock alerts', recent: 'Recent orders',
+      shifts: 'Shifts', noSales: 'No completed sales in this period.',
+    },
+    pos: {
+      title: 'Point of sale', search: 'Search the menu', order: 'Current order', empty: 'Tap a product to start an order.',
+      dine: 'Dine in', takeaway: 'Takeaway', hold: 'Hold order', held: 'Held orders', checkout: 'Take payment',
+      subtotal: 'Subtotal', discount: 'Discount', tax: 'Tax', total: 'Total', qty: 'Quantity', notes: 'Note for the bar',
+      add: 'Add to order', waste: 'Log waste', receipt: 'Receipt', newOrder: 'New order', change: 'Change',
+      cash: 'Cash received', reference: 'InstaPay reference', instapayNote: 'This saves the reference for a manual check. It does not confirm the transfer with InstaPay.',
+      customer: 'Customer name', method: 'Payment', other: 'Other method', cancelHeld: 'Cancel held order',
+    },
+  },
+  ar: {
+    nav: {
+      overview: 'نظرة عامة', pos: 'نقطة البيع', orders: 'الطلبات', products: 'المنتجات والقائمة', inventory: 'المخزون',
+      recipes: 'الوصفات والمكونات', employees: 'الموظفون والورديات', branches: 'الفروع', suppliers: 'الموردون والمشتريات',
+      roastery: 'المحمصة والدفعات', equipment: 'المعدات والصيانة', reports: 'المبيعات والتقارير', finance: 'المصروفات والمالية',
+      targets: 'الأهداف والحوافز', settings: 'الإعدادات',
+    },
+    common: {
+      save: 'حفظ', cancel: 'إلغاء', close: 'إغلاق', create: 'إنشاء', edit: 'تعديل', search: 'بحث', loading: 'جار التحميل',
+      empty: 'لا يوجد شيء هنا بعد', retry: 'حاول مرة أخرى', confirm: 'تأكيد', delete: 'حذف', all: 'كل الفروع',
+      today: 'اليوم', yesterday: 'أمس', week: 'هذا الأسبوع', month: 'هذا الشهر', custom: 'فترة محددة',
+      from: 'من', to: 'إلى', branch: 'الفرع', status: 'الحالة', actions: 'إجراءات', demo: 'بيانات تجريبية',
+      demoDetail: 'هذه الأرقام من قاعدة البيانات التجريبية المحلية، وليست مبيعات لحظية من فرع حقيقي.',
+      forbidden: 'ليست لديك صلاحية لهذه الصفحة.', signIn: 'تسجيل الدخول', signOut: 'تسجيل الخروج', language: 'اللغة',
+      english: 'English', arabic: 'العربية', required: 'هذا الحقل مطلوب.', saved: 'تم الحفظ.', failed: 'تعذر إكمال العملية.',
+      back: 'رجوع', print: 'طباعة', export: 'تنزيل CSV', next: 'التالي', previous: 'السابق',
+    },
+    login: {
+      title: 'أهلًا بعودتك', subtitle: 'سجل الدخول لإدارة الفرع.', email: 'البريد الإلكتروني', password: 'كلمة المرور',
+      submit: 'دخول', demoHint: 'حسابات التجربة تستخدم كلمة المرور Demo1234!. أسماء الحسابات موضحة في دليل التشغيل.',
+    },
+    dashboard: {
+      title: 'نظرة عامة', subtitle: 'أداء الفروع في هذه الفترة.',
+      sales: 'مبيعات اليوم', orders: 'الطلبات', aov: 'متوسط الطلب', profit: 'مجمل الربح', target: 'هدف الشهر',
+      low: 'نواقص المخزون', staff: 'على رأس العمل', waste: 'تكلفة الهدر', vs: 'مقارنة بالفترة السابقة', live: 'رقم مباشر',
+      trend: 'المبيعات عبر الوقت', categories: 'المبيعات حسب التصنيف', hourly: 'المبيعات حسب الساعة', payments: 'طرق الدفع',
+      sellers: 'الأكثر مبيعًا', branches: 'المبيعات حسب الفرع', alerts: 'تنبيهات المخزون', recent: 'أحدث الطلبات',
+      shifts: 'الورديات', noSales: 'لا توجد مبيعات مكتملة في هذه الفترة.',
+    },
+    pos: {
+      title: 'نقطة البيع', search: 'ابحث في القائمة', order: 'الطلب الحالي', empty: 'اختر منتجًا لبدء الطلب.',
+      dine: 'صالة', takeaway: 'سفري', hold: 'تعليق الطلب', held: 'الطلبات المعلقة', checkout: 'تحصيل',
+      subtotal: 'المجموع', discount: 'الخصم', tax: 'الضريبة', total: 'الإجمالي', qty: 'الكمية', notes: 'ملاحظة للبار',
+      add: 'إضافة للطلب', waste: 'تسجيل هدر', receipt: 'الإيصال', newOrder: 'طلب جديد', change: 'الباقي',
+      cash: 'المبلغ المستلم', reference: 'مرجع إنستاباي', instapayNote: 'يتم حفظ المرجع للمراجعة اليدوية. هذا لا يؤكد التحويل مع إنستاباي.',
+      customer: 'اسم العميل', method: 'الدفع', other: 'طريقة أخرى', cancelHeld: 'إلغاء الطلب المعلق',
+    },
+  },
+}

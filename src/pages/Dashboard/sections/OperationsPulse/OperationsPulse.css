@@ -1,0 +1,12 @@
+.recent-panel { background: white; border-radius: 24px; padding: 18px; box-shadow: 0 10px 28px rgba(150, 110, 90, 0.05); }
+.recent-panel header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.recent-panel h2 { margin: 0; font-size: 1.05rem; }
+.recent-panel header a { color: #b0897c; text-decoration: none; }
+.recent-table { overflow-x: auto; }
+.recent-panel table { width: 100%; border-collapse: collapse; }
+.recent-panel th { text-align: start; color: #b0897c; font-weight: 550; font-size: 0.88rem; padding: 10px 8px; }
+.recent-panel td { padding: 12px 8px; border-top: 1px solid #f3e7e1; color: #5c463f; }
+.item-cell { display: flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; }
+.item-cell strong, .item-cell small { display: block; }
+.item-cell small { color: #b0897c; }
+.recent-panel .cup { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; background: #f6eee9; color: #a56b52; }

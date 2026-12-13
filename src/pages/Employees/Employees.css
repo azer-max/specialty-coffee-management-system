@@ -1,0 +1,40 @@
+.employees-page, .stack { display: grid; gap: 12px; }
+.pin-pad { display: flex; gap: 12px; align-items: end; background: white; border: 1px solid var(--line); border-radius: 14px; padding: 12px; }
+.pin-pad input { letter-spacing: 0.3em; font-size: 1.3rem; }
+.person-cell { display: inline-flex; align-items: center; gap: 10px; }
+.person-cell span { display: grid; line-height: 1.2; }
+.person-cell small { color: var(--muted); font-size: 0.78rem; }
+.person-photo, .person-fallback {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex: 0 0 auto;
+}
+.person-fallback {
+  display: grid;
+  place-items: center;
+  background: #e7cbb8;
+  color: #6a4638;
+  font-weight: 700;
+}
+.muted { color: var(--muted); margin: 0; }
+.transfer-summary {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #f7eee9;
+  border: 1px solid var(--line);
+}
+.transfer-summary strong { font-size: 1.05rem; }
+.transfer-blockers {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--warning-bg);
+  color: var(--warning);
+  border: 1px solid rgba(165, 107, 29, 0.2);
+}
+.transfer-blockers ul { margin: 8px 0 0; padding-inline-start: 18px; }
+.transfer-actions { display: flex; gap: 8px; flex-wrap: wrap; }

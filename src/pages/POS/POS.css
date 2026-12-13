@@ -1,0 +1,22 @@
+.pos-page { display: grid; gap: 12px; }
+.pos-layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 16px; align-items: start; }
+.category-row, .choice-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 1px solid var(--line); background: white; border-radius: 999px; padding: 0 12px; min-height: 40px; }
+.chip.is-active { background: var(--coffee); color: white; border-color: var(--coffee); }
+.product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; }
+.ticket-total { display: flex; justify-content: space-between; font-size: 1.15rem; }
+.held-row, .choice-row button { min-height: 42px; border-radius: 12px; border: 1px solid var(--line); background: white; padding: 0 10px; }
+.choice-row button.is-active, .held-row { background: var(--coffee-soft); }
+.modifier-sheet, .receipt { display: grid; gap: 12px; }
+.cart-fab { display: none; }
+@media (max-width: 1024px) {
+  .pos-layout { grid-template-columns: 1fr; }
+  .ticket-panel { display: none; }
+  .ticket-panel.is-open { display: grid; position: fixed; inset: auto 0 62px 0; z-index: 24; max-height: 70vh; overflow: auto; }
+  .cart-fab { display: block; position: fixed; inset-inline: 16px; bottom: 76px; min-height: 52px; border: 0; border-radius: 14px; background: var(--coffee); color: white; font-weight: 700; z-index: 23; }
+}
+@media print {
+  body * { visibility: hidden; }
+  .receipt, .receipt * { visibility: visible; }
+  .receipt { position: absolute; inset: 0; }
+}

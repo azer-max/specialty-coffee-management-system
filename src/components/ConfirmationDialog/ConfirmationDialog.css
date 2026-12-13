@@ -1,0 +1,10 @@
+.confirm-copy {
+  margin: 0 0 18px;
+  color: var(--muted);
+}
+
+.confirm-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}

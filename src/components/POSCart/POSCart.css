@@ -1,0 +1,8 @@
+.pos-cart { display: grid; gap: 10px; }
+.pos-cart article { display: grid; grid-template-columns: 1fr auto; gap: 6px 10px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.pos-cart small, .linkish { color: var(--muted); background: none; border: 0; padding: 0; text-align: start; }
+.qty { display: flex; align-items: center; gap: 6px; }
+.qty button { width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--line); background: white; }
+.order-type { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.order-type button { min-height: 44px; border-radius: 12px; border: 1px solid var(--line); background: white; }
+.order-type button.is-active { background: var(--coffee); color: white; }

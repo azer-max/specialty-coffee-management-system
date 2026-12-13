@@ -1,0 +1,4 @@
+.filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; align-items: center; }
+.filter-bar button, .filter-bar select, .filter-bar input { min-height: 40px; }
+.chip { border: 1px solid var(--line); background: white; border-radius: 999px; padding: 0 12px; }
+.chip.is-active { background: var(--coffee); color: white; border-color: var(--coffee); }

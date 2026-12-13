@@ -1,0 +1,28 @@
+:root {
+  --bg: #f6ebe4;
+  --shell: #f7eee9;
+  --ink: #3a2d2a;
+  --coffee: #a56b52;
+  --coffee-dark: #8d5843;
+  --coffee-soft: #f3e3da;
+  --caramel: #c4896a;
+  --line: #eadfd8;
+  --card: #ffffff;
+  --muted: #8d746b;
+  --success: #2f7d57;
+  --success-bg: #e7f5ee;
+  --warning: #a56b1d;
+  --warning-bg: #fbf3e4;
+  --danger: #9c3b3b;
+  --danger-bg: #f8eaea;
+  --font: "Inter", "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --radius-sm: 14px;
+  --radius-card: 22px;
+  --radius-lg: 28px;
+  --shadow-card: 0 10px 30px rgba(140, 96, 78, 0.06);
+  --sidebar: 268px;
+  --sidebar-collapsed: 84px;
+  --topbar: 68px;
+  --container: 1440px;
+  --transition: 160ms ease;
+}

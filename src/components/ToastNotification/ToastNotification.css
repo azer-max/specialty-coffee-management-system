@@ -1,0 +1,22 @@
+.toast-stack {
+  position: fixed;
+  inset-inline-end: 16px;
+  bottom: 16px;
+  display: grid;
+  gap: 8px;
+  z-index: 60;
+}
+
+.toast {
+  min-width: 240px;
+  max-width: 360px;
+  text-align: start;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 14px;
+  color: white;
+  box-shadow: var(--shadow-card);
+}
+
+.toast-success { background: var(--success); }
+.toast-error { background: var(--danger); }

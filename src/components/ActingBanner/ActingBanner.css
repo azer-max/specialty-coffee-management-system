@@ -1,0 +1,48 @@
+.acting-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 18px;
+  margin: 0 18px;
+  border-radius: 14px;
+  background: linear-gradient(120deg, #3f2a24 0%, #6b4334 55%, #8d5843 100%);
+  color: #f8efe8;
+  box-shadow: 0 8px 24px rgba(63, 42, 36, 0.18);
+  animation: acting-in 280ms ease;
+}
+.acting-banner__copy {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.acting-banner__copy strong {
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+.acting-banner__copy span {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.acting-banner__copy small {
+  opacity: 0.75;
+  font-size: 0.8rem;
+}
+.acting-banner .btn {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.28);
+}
+.acting-banner .btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+@keyframes acting-in {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .acting-banner { animation: none; }
+}

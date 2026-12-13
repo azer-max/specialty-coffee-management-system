@@ -1,0 +1,5 @@
+.settings-page, .stack { display: grid; gap: 12px; }
+.notice { background: var(--warning-bg); padding: 12px; border-radius: 12px; }
+.role-card { background: white; border: 1px solid var(--line); border-radius: 14px; padding: 12px; display: grid; gap: 8px; }
+.perm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 6px; }
+.check { display: flex; gap: 8px; align-items: center; }

@@ -1,0 +1,77 @@
+.role-hero {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  gap: 18px;
+  align-items: stretch;
+  min-height: 168px;
+  padding: 22px 24px;
+  border-radius: 22px;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(247, 232, 222, 0.88)),
+    radial-gradient(circle at 90% 10%, rgba(196, 137, 106, 0.22), transparent 42%);
+  border: 1px solid rgba(165, 107, 82, 0.14);
+  overflow: hidden;
+  animation: role-hero-in 320ms ease;
+}
+.role-hero__eyebrow {
+  margin: 0 0 6px;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--coffee);
+  font-weight: 700;
+}
+.role-hero__text h1 {
+  margin: 0;
+  font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+  line-height: 1.15;
+  color: var(--ink);
+}
+.role-hero__text p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  max-width: 42ch;
+}
+.role-hero__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px !important;
+  font-size: 0.9rem;
+  color: #6a4638 !important;
+  font-weight: 600;
+}
+.role-hero__visual {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  min-height: 140px;
+  background:
+    linear-gradient(160deg, #8d5843, #3f2a24),
+    url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=640&q=60') center/cover;
+}
+.role-hero__visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.role-hero__fallback {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  color: #fff;
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+@keyframes role-hero-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+@media (max-width: 800px) {
+  .role-hero { grid-template-columns: 1fr; }
+  .role-hero__visual { min-height: 120px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .role-hero { animation: none; }
+}

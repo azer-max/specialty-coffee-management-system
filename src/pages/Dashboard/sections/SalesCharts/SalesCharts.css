@@ -1,0 +1,17 @@
+.insight-row { display: grid; grid-template-columns: 1.55fr 0.85fr; gap: 16px; align-items: stretch; }
+.panel { background: white; border-radius: 24px; padding: 18px 18px 12px; box-shadow: 0 10px 28px rgba(150, 110, 90, 0.05); min-width: 0; }
+.panel header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.panel h2 { margin: 0; font-size: 1.05rem; }
+.panel header a { color: #b0897c; text-decoration: none; font-size: 0.88rem; }
+.period-chips { display: flex; align-items: center; gap: 6px; }
+.period-chips button, .period-chips input { border: 0; background: #f6eee9; color: #8d746b; border-radius: 999px; min-height: 30px; padding: 0 10px; }
+.period-chips button.is-on { background: #b06d52; color: white; }
+.chart-body { height: 280px; }
+.muted { color: var(--muted); }
+.trend-list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
+.trend-list li { display: grid; grid-template-columns: 42px 1fr auto; gap: 10px; align-items: center; }
+.trend-list strong, .trend-list small { display: block; }
+.trend-list small { color: var(--muted); }
+.trend-list em { font-style: normal; color: #8d746b; font-weight: 650; }
+.cup { width: 42px; height: 42px; border-radius: 14px; display: grid; place-items: center; background: #f6eee9; color: #a56b52; }
+@media (max-width: 980px) { .insight-row { grid-template-columns: 1fr; } }

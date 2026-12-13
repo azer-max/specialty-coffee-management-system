@@ -1,0 +1,25 @@
+.mobile-nav { display: none; }
+@media (max-width: 960px) {
+  .mobile-nav {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    position: fixed;
+    inset-inline: 0;
+    bottom: 0;
+    background: white;
+    border-top: 1px solid var(--line);
+    z-index: 25;
+  }
+  .mobile-nav a, .mobile-nav button {
+    min-height: 62px;
+    border: 0;
+    background: transparent;
+    display: grid;
+    place-items: center;
+    gap: 2px;
+    font-size: 0.68rem;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .mobile-nav a.is-active { color: var(--coffee); }
+}

@@ -1,0 +1,47 @@
+.role-shortcuts {
+  display: grid;
+  gap: 12px;
+  padding: 16px 18px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(165, 107, 82, 0.12);
+  border-radius: 18px;
+}
+.role-shortcuts header h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+.role-shortcuts header p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.shortcut-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 10px;
+}
+.shortcut-chip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #f8ede5, #f1dfd2);
+  color: #5c3b2f;
+  text-decoration: none;
+  font-weight: 650;
+  font-size: 0.92rem;
+  text-align: center;
+  border: 1px solid rgba(165, 107, 82, 0.12);
+  transition: transform 160ms ease, background 160ms ease, box-shadow 160ms ease;
+}
+.shortcut-chip:hover {
+  background: linear-gradient(180deg, #f3e2d6, #e8d0bf);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(140, 96, 78, 0.1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .shortcut-chip { transition: none; }
+  .shortcut-chip:hover { transform: none; }
+}

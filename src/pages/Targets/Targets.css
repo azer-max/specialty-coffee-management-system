@@ -1,0 +1,2 @@
+.targets-page, .stack { display: grid; gap: 12px; }
+.pace-card { background: white; border: 1px solid var(--line); border-radius: 14px; padding: 16px; }

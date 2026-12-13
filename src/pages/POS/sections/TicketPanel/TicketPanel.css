@@ -1,0 +1,11 @@
+.ticket-panel {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 14px;
+  display: grid;
+  gap: 10px;
+  position: sticky;
+  top: 84px;
+}
+.ticket-panel h2, .ticket-panel h3 { margin: 0; }

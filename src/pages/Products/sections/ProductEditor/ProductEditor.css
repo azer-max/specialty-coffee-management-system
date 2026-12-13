@@ -1,0 +1,16 @@
+.editor-tabs, .editor-form, .stack { display: grid; gap: 12px; }
+.editor-tabs { grid-auto-flow: column; justify-content: start; }
+.editor-tabs button { min-height: 40px; border: 0; background: transparent; border-bottom: 2px solid transparent; }
+.editor-tabs button.is-active { border-color: var(--coffee); color: var(--coffee); font-weight: 700; }
+.check { display: flex; gap: 8px; align-items: center; }
+.product-photo-preview {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.product-photo-preview img {
+  width: 72px;
+  height: 72px;
+  border-radius: 12px;
+  object-fit: cover;
+}

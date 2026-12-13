@@ -1,0 +1,12 @@
+.table-wrap { overflow: auto; background: white; border: 1px solid var(--line); border-radius: 14px; }
+.data-table { width: 100%; border-collapse: collapse; }
+.data-table th, .data-table td { padding: 12px 14px; text-align: start; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.data-table th { color: var(--muted); font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.card-list { display: none; }
+@media (max-width: 800px) {
+  .table-wrap { display: none; }
+  .card-list { display: grid; gap: 10px; }
+  .data-card { background: white; border: 1px solid var(--line); border-radius: 14px; padding: 12px; }
+  .data-card p { display: flex; justify-content: space-between; gap: 12px; margin: 6px 0; }
+  .data-card span { color: var(--muted); }
+}
